@@ -1,0 +1,17 @@
+{
+    "name": "ayoub-php/framework-minimaliste",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ayoub elfaqir",
+            "email": "ayoub.elfaqir1@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.0"
+    }
+}
